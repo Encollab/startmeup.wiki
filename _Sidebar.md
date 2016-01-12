@@ -1,3 +1,3 @@
-[Home]()
+[Home](https://github.com/Encollab/startmeup/wiki)
 
-[Second Page]()
+[Second Page](https://github.com/Encollab/startmeup/wiki/Second-Page)
