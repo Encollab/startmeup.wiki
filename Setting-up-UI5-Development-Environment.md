@@ -6,7 +6,7 @@ After the JDK installation, set up the environment variable by following the ste
 
 * open _command prompt_, type _"**control sysdm.cpl**"_
 
-![](https://github.com/Encollab/startmeup/blob/master/files/pics/00.png)
+![](https://github.com/Encollab/startmeup/blob/master/files/pics/00.PNG)
 
 * go to _Advanced_ tab, click _"**Environment Variables**"_
 
@@ -75,7 +75,7 @@ After that, go to "Window > Show View > Servers"
 
 You will see the new server has been added. Right click on the instance to start and stop the server.
 
-![](https://github.com/Encollab/startmeup/blob/master/files/pics/27.png)
+![](https://github.com/Encollab/startmeup/blob/master/files/pics/27.PNG)
 
 * if you receive the following error when starting the server.
 
@@ -112,7 +112,7 @@ Once the installation is done, it will prompt to restart the Eclipse. Click **"Y
 
 ![](https://github.com/Encollab/startmeup/blob/master/files/pics/25.png)
 
-### Simple Hello World UI5 web application
+## > Simple Hello World UI5 web application
 
 * Open Eclipse, click **"File > New > Others"**. Choose **"SAPUI5 Application Development > Application Project"**
 
@@ -126,11 +126,11 @@ Once the installation is done, it will prompt to restart the Eclipse. Click **"Y
 
 * Go to **"index.html"** and type _Hello World_ in the body tag
 
-![](https://github.com/Encollab/startmeup/blob/master/files/pics/31_b.png)
+![](https://github.com/Encollab/startmeup/blob/master/files/pics/31_b.PNG)
 
 * Save the project. Run As > Run on Server > Choose the Tomcat, you will see the following screen
 
-![](https://github.com/Encollab/startmeup/blob/master/files/pics/33.png)
+![](https://github.com/Encollab/startmeup/blob/master/files/pics/33.PNG)
 
 * You can also **Deploy on the Tomcat Server** by exporting the project as **.WAR**
 
@@ -142,8 +142,9 @@ Once the installation is done, it will prompt to restart the Eclipse. Click **"Y
 
 * Restart the apache by running **"startup.bat"** from the _command prompt_. You can access your web application under **"http://localhost:8080/app_name/index.html"**
 
-![](https://github.com/Encollab/startmeup/blob/master/files/pics/32.png)
+![](https://github.com/Encollab/startmeup/blob/master/files/pics/32.PNG)
 
-
+## > Read Me First
+It is recommended to read the information on this [link](https://openui5.hana.ondemand.com/#docs/guide/167193ced54c41c3961d7df3479d7bbe.html) before starting to use OpenUI5.
 
 
