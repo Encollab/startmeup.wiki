@@ -1,3 +1,6 @@
+> This wiki shows all the information that one will need to set up and run for EnCollab.
+***
+
 ### Tools and Equipments
 1. #### Processor :computer:
 Preferably preferably (Core i5 3rd Generation or higher)
@@ -96,4 +99,3 @@ http://webdesign.tutsplus.com/courses
 #### Splash
 https://www.experiencesplash.com/splashapp/
 https://www.experiencesplash.com/splashapp/learning
-
